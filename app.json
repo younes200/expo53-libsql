@@ -10,7 +10,8 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.betoatexpo.notesapp"
+      "bundleIdentifier": "com.betoatexpo.notesapp",
+      "appleTeamId": "3W7Y8BJ635"
     },
     "web": {
       "bundler": "metro",
